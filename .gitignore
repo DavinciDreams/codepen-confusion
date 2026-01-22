@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Build artifacts
+bin/
+obj/
+dist/
+build/
+
+# IDE files
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# TypeScript
+*.js.map
+*.d.ts.map
+
+# C#
+*.cache
+*.log
+
+# Package files
+*.nupkg
+*.snupkg
